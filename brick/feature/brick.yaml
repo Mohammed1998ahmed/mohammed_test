@@ -1,0 +1,13 @@
+name: feature
+description: Generate a clean architecture feature structure.
+
+version: 0.1.0+1
+
+environment:
+  mason: ^0.1.2
+
+vars:
+  name:
+    type: string
+    description: Feature name
+    prompt: What is the feature name?
